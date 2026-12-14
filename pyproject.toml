@@ -1,0 +1,28 @@
+[project]
+name = "segapp"
+version = "0.3.1"
+description = "Lung density segmentation (lungmask + GMM) and radiomics for chest CT, with a desktop viewer"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.0",
+    "scipy",
+    "pandas",
+    "pydicom>=3.0",
+    "simpleitk>=2.4",
+    "psutil",
+    "pyside6-essentials>=6.8",
+    "pyqtgraph>=0.13.7",
+    "pyopengl>=3.1.7",
+    "torch",  # the Windows wheels on PyPI are CPU-only, which is what we want
+    "lungmask==0.2.22",
+    # PyPI only has PyRadiomics wheels up to Python 3.9, so it is built from the
+    # v3.1.0 source. On Windows this needs "Microsoft C++ Build Tools" once, on
+    # the PC that builds the app (not on the doctors' PCs).
+    "pyradiomics @ git+https://github.com/AIM-Harvard/pyradiomics@v3.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.11",
+]

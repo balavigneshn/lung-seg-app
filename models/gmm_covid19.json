@@ -1,0 +1,35 @@
+{
+  "description": "Gaussian mixture for lung density classes (COVID-19). Exported from GMM_parameters_COVID-19.joblib; numbers copied exactly.",
+  "source_file": "GMM_parameters_COVID-19.joblib",
+  "source_sha256": "05297ccedfc8e4d9750a2d4e56a2e077b521c54367b8a48e713e0e19082adc12",
+  "source_sklearn_version": "0.23.2",
+  "covariance_type": "full",
+  "weights": [
+    0.33915990642224586,
+    0.10571912709486199,
+    0.3616389523334142,
+    0.054676443906238506,
+    0.13880556972106453
+  ],
+  "means": [
+    -950.3544500042553,
+    -12.538960369867898,
+    -828.9766503995246,
+    -337.0348141143251,
+    -652.2653037063887
+  ],
+  "covariances": [
+    1936.6595291347662,
+    37633.97437359867,
+    3413.06554291841,
+    24547.223946213202,
+    8927.180354615342
+  ],
+  "precisions_cholesky": [
+    0.022723402512952625,
+    0.005154777896092829,
+    0.017117001385729438,
+    0.006382617338285107,
+    0.010583829758210699
+  ]
+}

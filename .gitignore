@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+build/
+dist/
+sample_data/
+models/*.pth
+*.partial/
+speed_test_result.txt
+.venv-test/
+wheels/
+setup.log
+
+# Patient data and local-only files: never commit these (the repository is public).
+dataset/
+Dataset/
+Results/
+App daa/
+Atomated data/
+my-original-code/
+*.nii
+*.nii.gz
+*.dcm
+DICOMDIR
+*.py[oc]
+*.egg-info
+.DS_Store
