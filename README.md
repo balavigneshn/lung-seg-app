@@ -1,5 +1,7 @@
 # Lung Density Segmentation app
 
+this is a test
+
 Windows desktop app for doctors. It finds the CT series in patients' DICOM
 folders, segments the lungs (lungmask R231), sorts lung voxels into five density
 classes with the fitted GMM, smooths the labels (the "averaged" segmentation),
